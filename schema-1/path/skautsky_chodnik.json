@@ -238,7 +238,10 @@
                 "validators": [
                   "me"
                 ],
-                "id": "PATH1-PART2-CHAP5-TASK1"
+                "id": "PATH1-PART2-CHAP5-TASK1",
+                "badges": [
+                  "BAD10"
+                ]
               }
             ],
             "id": "PATH1-PART2-CHAP5"
@@ -1006,7 +1009,10 @@
                 ],
                 "required": false,
                 "points": "XY",
-                "id": "PATH2-PART2-CHAP1-TASK6"
+                "id": "PATH2-PART2-CHAP1-TASK6",
+                "badges": [
+                  "BAD10"
+                ]
               }
             ],
             "id": "PATH2-PART2-CHAP1"
@@ -1155,7 +1161,10 @@
                 ],
                 "required": false,
                 "points": "XY",
-                "id": "PATH2-PART2-CHAP5-TASK4"
+                "id": "PATH2-PART2-CHAP5-TASK4",
+                "badges": [
+                  "BAD37"
+                ]
               }
             ],
             "id": "PATH2-PART2-CHAP5"
@@ -1312,7 +1321,10 @@
                 ],
                 "required": false,
                 "points": "XY",
-                "id": "PATH2-PART2-CHAP8-TASK6"
+                "id": "PATH2-PART2-CHAP8-TASK6",
+                "badges": [
+                  "BAD32"
+                ]
               }
             ],
             "challenge": {
@@ -1385,7 +1397,10 @@
                 ],
                 "required": false,
                 "points": "XY",
-                "id": "PATH2-PART3-CHAP1-TASK5"
+                "id": "PATH2-PART3-CHAP1-TASK5",
+                "badges": [
+                  "BAD15"
+                ]
               }
             ],
             "id": "PATH2-PART3-CHAP1"
@@ -1431,7 +1446,30 @@
                 ],
                 "required": false,
                 "points": "XY",
-                "id": "PATH2-PART3-CHAP2-TASK4"
+                "id": "PATH2-PART3-CHAP2-TASK4",
+                "badges": [
+                  "BAD59",
+                  "BAD60",
+                  "BAD61",
+                  "BAD62",
+                  "BAD63",
+                  "BAD64",
+                  "BAD65",
+                  "BAD66",
+                  "BAD67",
+                  "BAD68",
+                  "BAD69",
+                  "BAD70",
+                  "BAD71",
+                  "BAD72",
+                  "BAD73",
+                  "BAD74",
+                  "BAD75",
+                  "BAD76",
+                  "BAD77",
+                  "BAD78",
+                  "BAD79"
+                ]
               }
             ],
             "id": "PATH2-PART3-CHAP2"
@@ -1585,7 +1623,11 @@
                 ],
                 "required": false,
                 "points": "XY",
-                "id": "PATH2-PART4-CHAP2-TASK5"
+                "id": "PATH2-PART4-CHAP2-TASK5",
+                "badges": [
+                  "BAD81",
+                  "BAD87"
+                ]
               }
             ],
             "id": "PATH2-PART4-CHAP1"
@@ -1631,7 +1673,11 @@
                 ],
                 "required": false,
                 "points": "XY",
-                "id": "PATH2-PART4-CHAP3-TASK4"
+                "id": "PATH2-PART4-CHAP3-TASK4",
+                "badges": [
+                  "BAD48",
+                  "BAD39"
+                ]
               }
             ],
             "id": "PATH2-PART4-CHAP3"
@@ -1778,7 +1824,11 @@
                 ],
                 "required": false,
                 "points": "XY",
-                "id": "PATH2-PART4-CHAP6-TASK5"
+                "id": "PATH2-PART4-CHAP6-TASK5",
+                "badges": [
+                  "BAD2",
+                  "BAD1"
+                ]
               }
             ],
             "id": "PATH2-PART4-CHAP6"
@@ -1835,7 +1885,10 @@
                 ],
                 "required": false,
                 "points": "XY",
-                "id": "PATH2-PART4-CHAP7-TASK5"
+                "id": "PATH2-PART4-CHAP7-TASK5",
+                "badges": [
+                  "BAD30"
+                ]
               }
             ],
             "id": "PATH2-PART4-CHAP7"
@@ -1891,7 +1944,10 @@
                 ],
                 "required": false,
                 "points": "XY",
-                "id": "PATH2-PART4-CHAP8-TASK5"
+                "id": "PATH2-PART4-CHAP8-TASK5",
+                "badges": [
+                  "BAD30"
+                ]
               }
             ],
             "id": "PATH2-PART4-CHAP8"
@@ -1948,7 +2004,10 @@
                 ],
                 "required": false,
                 "points": "XY",
-                "id": "PATH2-PART4-CHAP10-TASK5"
+                "id": "PATH2-PART4-CHAP10-TASK5",
+                "badges": [
+                  "BAD9"
+                ]
               }
             ],
             "id": "PATH2-PART4-CHAP9"
@@ -2050,7 +2109,10 @@
                 ],
                 "required": false,
                 "points": "XY",
-                "id": "PATH2-PART4-CHAP13-TASK5"
+                "id": "PATH2-PART4-CHAP13-TASK5",
+                "badges": [
+                  "BAD14"
+                ]
               }
             ],
             "id": "PATH2-PART4-CHAP12"
@@ -2225,7 +2287,11 @@
                   "leader"
                 ],
                 "points": "XY",
-                "id": "PATH3-PART1-CHAP3-TASK5"
+                "id": "PATH3-PART1-CHAP3-TASK5",
+                "badges": [
+                  "BAD23",
+                  "BAD89"
+                ]
               }
             ],
             "id": "PATH3-PART1-CHAP3"
@@ -2351,7 +2417,10 @@
                 ],
                 "required": false,
                 "points": "XY",
-                "id": "PATH3-PART1-CHAP5-TASK6"
+                "id": "PATH3-PART1-CHAP5-TASK6",
+                "badges": [
+                  "BAD34"
+                ]
               }
             ],
             "id": "PATH3-PART1-CHAP5"
@@ -2411,7 +2480,10 @@
                 ],
                 "required": false,
                 "points": "XY",
-                "id": "PATH3-PART1-CHAP6-TASK5"
+                "id": "PATH3-PART1-CHAP6-TASK5",
+                "badges": [
+                  "BAD29"
+                ]
               }
             ],
             "id": "PATH3-PART1-CHAP6"
@@ -2458,7 +2530,10 @@
                 ],
                 "required": false,
                 "points": "XY",
-                "id": "PATH3-PART1-CHAP7-TASK4"
+                "id": "PATH3-PART1-CHAP7-TASK4",
+                "badges": [
+                  "BAD24"
+                ]
               }
             ],
             "id": "PATH3-PART1-CHAP7"
@@ -2535,7 +2610,11 @@
                 ],
                 "required": false,
                 "points": "XY",
-                "id": "PATH3-PART2-CHAP1-TASK6"
+                "id": "PATH3-PART2-CHAP1-TASK6",
+                "badges": [
+                  "BAD20",
+                  "BAD42"
+                ]
               }
             ],
             "id": "PATH3-PART2-CHAP1"
@@ -2596,7 +2675,10 @@
                   "leader"
                 ],
                 "points": 60,
-                "id": "PATH3-PART2-CHAP3-TASK1"
+                "id": "PATH3-PART2-CHAP3-TASK1",
+                "badges": [
+                  "BAD25"
+                ]
               },
               {
                 "name": "Oslava hrdosťou",
@@ -2742,7 +2824,11 @@
                 ],
                 "required": false,
                 "points": "XY",
-                "id": "PATH3-PART2-CHAP5-TASK5"
+                "id": "PATH3-PART2-CHAP5-TASK5",
+                "badges": [
+                  "BAD44",
+                  "BAD32"
+                ]
               }
             ],
             "id": "PATH3-PART2-CHAP5"
@@ -2789,7 +2875,11 @@
                 ],
                 "required": false,
                 "points": "XY",
-                "id": "PATH3-PART2-CHAP6-TASK4"
+                "id": "PATH3-PART2-CHAP6-TASK4",
+                "badges": [
+                  "BAD37",
+                  "BAD89"
+                ]
               }
             ],
             "id": "PATH3-PART2-CHAP6"
@@ -2848,7 +2938,10 @@
                 ],
                 "required": false,
                 "points": "XY",
-                "id": "PATH3-PART2-CHAP7-TASK5"
+                "id": "PATH3-PART2-CHAP7-TASK5",
+                "badges": [
+                  "BAD94"
+                ]
               }
             ],
             "id": "PATH3-PART2-CHAP7"
@@ -2937,7 +3030,12 @@
                 ],
                 "required": false,
                 "points": "XY",
-                "id": "PATH3-PART3-CHAP1-TASK7"
+                "id": "PATH3-PART3-CHAP1-TASK7",
+                "badges": [
+                  "BAD71",
+                  "BAD75",
+                  "BAD59"
+                ]
               }
             ],
             "id": "PATH3-PART3-CHAP1"
@@ -3268,7 +3366,10 @@
                 ],
                 "required": false,
                 "points": "XY",
-                "id": "PATH3-PART4-CHAP1-TASK6"
+                "id": "PATH3-PART4-CHAP1-TASK6",
+                "badges": [
+                  "BAD30"
+                ]
               }
             ],
             "id": "PATH3-PART4-CHAP1"
@@ -3448,7 +3549,10 @@
                 ],
                 "required": false,
                 "points": "XY",
-                "id": "PATH3-PART4-CHAP4-TASK5"
+                "id": "PATH3-PART4-CHAP4-TASK5",
+                "badges": [
+                  "BAD48"
+                ]
               }
             ],
             "id": "PATH3-PART4-CHAP4"
@@ -3602,7 +3706,10 @@
                 ],
                 "required": false,
                 "points": "XY",
-                "id": "PATH3-PART4-CHAP7-TASK5"
+                "id": "PATH3-PART4-CHAP7-TASK5",
+                "badges": [
+                  "BAD57"
+                ]
               }
             ],
             "id": "PATH3-PART4-CHAP7"
@@ -3660,7 +3767,12 @@
                 ],
                 "required": false,
                 "points": "XY",
-                "id": "PATH3-PART4-CHAP8-TASK5"
+                "id": "PATH3-PART4-CHAP8-TASK5",
+                "badges": [
+                  "BAD85",
+                  "BAD92",
+                  "BAD86"
+                ]
               }
             ],
             "id": "PATH3-PART4-CHAP8"
@@ -3718,7 +3830,10 @@
                 ],
                 "required": false,
                 "points": "XY",
-                "id": "PATH3-PART4-CHAP9-TASK5"
+                "id": "PATH3-PART4-CHAP9-TASK5",
+                "badges": [
+                  "BAD18"
+                ]
               }
             ],
             "id": "PATH3-PART4-CHAP9"
@@ -3776,7 +3891,10 @@
                 ],
                 "required": false,
                 "points": "XY",
-                "id": "PATH3-PART4-CHAP10-TASK5"
+                "id": "PATH3-PART4-CHAP10-TASK5",
+                "badges": [
+                  "BAD6"
+                ]
               }
             ],
             "id": "PATH3-PART4-CHAP10"
@@ -3824,7 +3942,10 @@
                 ],
                 "required": false,
                 "points": "XY",
-                "id": "PATH3-PART4-CHAP11-TASK4"
+                "id": "PATH3-PART4-CHAP11-TASK4",
+                "badges": [
+                  "BAD5"
+                ]
               }
             ],
             "id": "PATH3-PART4-CHAP11"

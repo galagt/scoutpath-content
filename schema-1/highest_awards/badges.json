@@ -8,10 +8,6 @@
         "image": "orli_skaut.png",
         "tasks": [
           {
-            "description": "Skauti a skautky musia do svojich 20. narodenín splniť nasledujúce podmienky:",
-            "id": "NPO134-LEV1-TAS1"
-          },
-          {
             "description": "zložená nováčikovská skúška,",
             "id": "NPO134-LEV1-TAS2"
           },
@@ -20,20 +16,59 @@
             "id": "NPO134-LEV1-TAS3"
           },
           {
-            "description": "úspešné ukončenie skautských stupňov napredovania – Skautský chodník,",
-            "id": "NPO134-LEV1-TAS4"
+            "description": "úspešné ukončenie skautských stupňov napredovania,",
+            "id": "NPO134-LEV1-TAS4",
+            "links": [
+              {
+                "type": "course",
+                "id": "SCOUTPATH"
+              }
+            ]
           },
           {
-            "description": "úspešné ukončenie rangerských stupňov napredovania – Rangerský horizont,",
-            "id": "NPO134-LEV1-TAS5"
+            "description": "úspešné ukončenie rangerských stupňov napredovania,",
+            "id": "NPO134-LEV1-TAS5",
+            "links": [
+              {
+                "type": "horizon"
+              }
+            ]
           },
           {
-            "description": "získanie 5 odboriek: Občan, Táborník, Kultúra, Prvá pomoc a Ochranca prírody,",
-            "id": "NPO134-LEV1-TAS6"
+            "description": "získanie 5 odboriek,",
+            "id": "NPO134-LEV1-TAS6",
+            "links": [
+              {
+                "type": "badge",
+                "id": "BAD25"
+              },
+              {
+                "type": "badge",
+                "id": "BAD15"
+              },
+              {
+                "type": "badge",
+                "id": "BAD88"
+              },
+              {
+                "type": "badge",
+                "id": "BAD30"
+              },
+              {
+                "type": "badge",
+                "id": "BAD10"
+              }
+            ]
           },
           {
-            "description": "získanie výzvy Rytierske stužky,",
-            "id": "NPO134-LEV1-TAS7"
+            "description": "získanie výzvy,",
+            "id": "NPO134-LEV1-TAS7",
+            "links": [
+              {
+                "type": "badge",
+                "id": "CHA116"
+              }
+            ]
           },
           {
             "description": "získanie 4. stupňa ocenenia 7 ľalií,",
@@ -44,7 +79,8 @@
             "id": "NPO134-LEV1-TAS9"
           }
         ],
-        "id": "NPO134-LEV1"
+        "id": "NPO134-LEV1",
+        "description": "Skauti a skautky musia do svojich 20. narodenín splniť nasledujúce podmienky:"
       }
     ],
     "id": "NPO134"
@@ -58,10 +94,6 @@
         "image": "medvedi_skaut.png",
         "tasks": [
           {
-            "description": "Skauti a skautky musia do svojich 16. narodenín splniť nasledujúce podmienky:",
-            "id": "NPO135-LEV1-TAS1"
-          },
-          {
             "description": "zložená nováčikovská skúška,",
             "id": "NPO135-LEV1-TAS2"
           },
@@ -70,23 +102,54 @@
             "id": "NPO135-LEV1-TAS3"
           },
           {
-            "description": "úspešné ukončenie skautských stupňov napredovania – Skautský chodník,",
-            "id": "NPO135-LEV1-TAS4"
+            "description": "úspešné ukončenie skautských stupňov napredovania,",
+            "id": "NPO135-LEV1-TAS4",
+            "links": [
+              {
+                "type": "course",
+                "id": "SCOUTPATH"
+              }
+            ]
           },
           {
-            "description": "získanie 3 odboriek zeleného stupňa: Prvá pomoc, Táborník + jedna voliteľná odborka,",
-            "id": "NPO135-LEV1-TAS5"
+            "description": "získanie 3 odboriek zeleného stupňa – 2 uvedených a 1 ďalšej podľa vlastného výberu,",
+            "id": "NPO135-LEV1-TAS5",
+            "links": [
+              {
+                "type": "level",
+                "id": "BAD30-LEV1"
+              },
+              {
+                "type": "level",
+                "id": "BAD15-LEV1"
+              },
+              {
+                "type": "anyMeritLevel",
+                "count": 1
+              }
+            ]
           },
           {
-            "description": "získanie 2 výziev: Modrý život + jedna voliteľná výzva,",
-            "id": "NPO135-LEV1-TAS6"
+            "description": "získanie 2 výziev – uvedenej a 1 ďalšej podľa vlastného výberu,",
+            "id": "NPO135-LEV1-TAS6",
+            "links": [
+              {
+                "type": "badge",
+                "id": "CHA114"
+              },
+              {
+                "type": "anyChallenge",
+                "count": 1
+              }
+            ]
           },
           {
             "description": "získanie 2. stupňa ocenenia 7 ľalií.",
             "id": "NPO135-LEV1-TAS7"
           }
         ],
-        "id": "NPO135-LEV1"
+        "id": "NPO135-LEV1",
+        "description": "Skauti a skautky musia do svojich 16. narodenín splniť nasledujúce podmienky:"
       }
     ],
     "id": "NPO135"

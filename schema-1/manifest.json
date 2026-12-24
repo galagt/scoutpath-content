@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": 1,
+  "version": 2,
   "files": {
     "challenges/24_hodin_na_strome.png": {
       "sha256": "d526bb3533146549ad42be9b4d37d34e2167cc9a6de94ea60899e20728bb44ce",
@@ -119,8 +119,8 @@
       "size": 34764
     },
     "highest_awards/badges.json": {
-      "sha256": "738072c270c2f2936522f17bdd5ceacd2fc3d528155eb92b4bcbc7727668f065",
-      "size": 2857
+      "sha256": "c46595972bdc7f4740aa9dbf891dba9b275a7b65570d0a5abd067b8a5e684cc5",
+      "size": 4192
     },
     "highest_awards/medvedi_skaut.png": {
       "sha256": "e452bfc24cd94eeaaa23f2d8aee229f4c18d15b81693370be32de8385e39fd40",
@@ -939,8 +939,8 @@
       "size": 21425
     },
     "path/skautsky_chodnik.json": {
-      "sha256": "2afe8146524269aa2bdda6b3ddfac42ba39a62584bed25b7ec75310c1cf1d9ee",
-      "size": 149553
+      "sha256": "adf4e9c3aa50d859aec8ccbc5d7129482ec5b9e238693c3e37f0e1a7c53a8f37",
+      "size": 152575
     }
   }
 }
